@@ -6,29 +6,6 @@
   const text = document.querySelector('#typed-text');
   const replay = document.querySelector('.replay');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  // Move the video separately so scrolling never interrupts the hand's horizontal travel.
-  let frame = 0;
-  let offset = 0;
-  function updateDepth() {
-    frame = 0;
-    const height = intro.offsetHeight;
-    const distance = Math.min(height, Math.max(0, -intro.getBoundingClientRect().top));
-    const target = reducedMotion.matches ? 0 : distance * 0.38;
-    if (reducedMotion.matches || distance === height || Math.abs(target - offset) < 0.25) {
-      offset = target;
-    } else {
-      offset += (target - offset) * 0.2;
-      scheduleDepth();
-    }
-    video.style.transform = offset ? `translate3d(0, ${offset}px, 0)` : '';
-  }
-  function scheduleDepth() {
-    if (!frame) frame = requestAnimationFrame(updateDepth);
-  }
-  window.addEventListener('scroll', scheduleDepth, { passive: true });
-  window.addEventListener('resize', scheduleDepth);
-  reducedMotion.addEventListener('change', scheduleDepth);
-  scheduleDepth();
   const message = "Hi, I'm Yutong Shen,\nan AI researcher.";
   let run = 0;
   let moving = false;

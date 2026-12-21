@@ -16,7 +16,9 @@
     if (distance === previousDistance) return;
     previousDistance = distance;
     intro.style.setProperty('--scroll-distance', distance + 'px');
+    intro.style.setProperty('--cue-opacity', Math.max(0, 1 - distance / 90));
     intro.classList.toggle('scrolled', distance > 0);
+    intro.classList.toggle('cue-hidden', distance >= 90);
   }
   window.addEventListener('scroll', syncScroll, { passive: true });
   window.addEventListener('resize', syncScroll);

@@ -8,11 +8,6 @@ body.academic-home { padding-top: 0; }
   position: absolute; right: -2%; bottom: -2%;
   width: 55%; height: var(--wave-height); max-width: none;
 }
-.wallpaper-sun {
-  position: absolute; left: 82%; bottom: calc(var(--wave-height) - min(5vw, 9svh));
-  width: min(15vw, 25svh); aspect-ratio: 1; border-radius: 50%;
-  transform: translateX(-50%); background: linear-gradient(#d63828, #f0623f);
-}
 .intro .hand { mix-blend-mode: multiply; }
 @media (scripting: enabled) {
   body:not(.js) .intro .greeting { visibility: hidden; }
@@ -29,15 +24,12 @@ body.academic-home { padding-top: 0; }
   .intro .scroll-cue { translate: 0 calc(var(--scroll-distance, 0px) * -.13); }
   .intro.scrolled .wallpaper * { animation-play-state: paused; }
   .ocean-wave { animation: tide 9s ease-in-out infinite alternate; }
-  .wallpaper-sun { animation: sunrise 18s ease-in-out infinite alternate; }
 }
 @keyframes tide {
   from { transform: translate(1%, 1.4%); }
   to { transform: translate(-1%, -1.4%); }
 }
-@keyframes sunrise { to { transform: translate(-50%, -6%); } }
 @media (max-width: 640px) {
-  .wallpaper-sun { width: 23vw; left: 79%; top: 17%; bottom: auto; }
   .wallpaper .ocean-wave { width: 66%; height: min(27%, 46vw); right: -14%; }
 }
 #intro { position: sticky; top: min(0px, 100svh - 440px); z-index: 0; }

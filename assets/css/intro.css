@@ -1,13 +1,20 @@
-:root { color-scheme: light; font-family: Arial, Helvetica, sans-serif; color: #191919; background: #fff; }
-* { box-sizing: border-box; }
-body { margin: 0; background: #fff; }
-.intro { position: relative; width: 100%; height: 100svh; min-height: 440px; overflow: hidden; }
+body.academic-home { padding-top: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+#about { position: sticky; top: 0; z-index: 1020; margin-bottom: 24px; }
+#about:focus { outline: none; }
+#projects-title { scroll-margin-top: 80px; }
+.academic-home .intro a.social-button { color: white !important; text-decoration: none; }
+.academic-home .intro a.about-button { color: #101c36 !important; text-decoration: none; gap: 10px; padding-inline: 18px; }
+.academic-home .intro a.credit { color: #777 !important; }
+.intro { color: #191919; font-family: Arial, Helvetica, sans-serif; position: relative; width: 100%; height: 100svh; min-height: 440px; overflow: hidden; }
 .hand { position: absolute; left: 50%; top: 50%; width: min(420px, 30vw, 70svh); transform: translate(-50%, -50%); }
 .hand video { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; }
 .greeting { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 46%; text-align: center; max-width: 680px; margin: 0; font-size: clamp(28px, 3.4vw, 54px); font-weight: 500; line-height: 1.25; letter-spacing: -.045em; text-wrap: balance; }
 .typed { white-space: pre-line; }
 .greeting { top: 42%; }
-.greeting h1 { margin: 0; font: inherit; letter-spacing: inherit; }
+.intro .greeting h1 { margin: 0; font: inherit; letter-spacing: inherit; }
 .social-links { position: absolute; top: calc(100% + 26px); left: 50%; transform: translateX(-50%); display: flex; gap: 12px; }
 .social-button { display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; padding: 11px; border: 0; border-radius: 10px; background: #111; color: #fff; cursor: pointer; text-decoration: none; transition: background .2s, transform .2s; }
 .social-button svg { display: block; width: 20px; height: 20px; flex: none; }
@@ -38,7 +45,9 @@ body { margin: 0; background: #fff; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 body:not(.js) .hand { transform: translate(calc(-50% - 35vw), -50%); }
 @media (max-width: 640px) {
-  .intro { min-height: 540px; }
+  .intro { min-height: 620px; }
+  .intro .greeting { top: 54%; }
+  .academic-home .intro a.about-button { font-size: 15px; }
   .hand { width: min(64vw, 340px, 46svh); }
   .intro.settled .hand, body:not(.js) .hand { transform: translate(calc(-50% - 23vw), calc(-50% - 18svh)); }
   .greeting { left: 50%; top: 58%; width: 88%; font-size: clamp(30px, 7.8vw, 46px); }

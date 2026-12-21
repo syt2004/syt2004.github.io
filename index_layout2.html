@@ -1,42 +1,11 @@
----
-layout: default
-title : Homepage
-navbar_title: Home
-body_class: academic-home
----
-
-<div class="row">
-    <div class="col-lg-3 col-md-4">
-        {% include widgets/profile_card_mini.html %}
-    </div>
-    <div class="col-lg-9 col-md-8">
-
-        {% include widgets/profile_card_bio_only.html %}
-    </div>
-</div>
-
-        {% if site.data.display.homepage.show_experience %}
-            {% include widgets/experience_card.html %}
-        {% endif %}
-
-        {% if site.data.display.homepage.show_selected_publications %}
-        {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
-        {% include widgets/home_publications.html publications=pubs %}
-        {% endif %}
-
-<section class="projects-section" aria-labelledby="projects-title">
-    <h2 id="projects-title">Projects</h2>
-    <article class="project-entry">
-        <video class="project-video" controls autoplay muted loop playsinline preload="metadata" poster="{{ '/assets/images/projects/hku-home-robot.jpg' | relative_url }}" aria-label="Home service robot project demonstration">
-            <source src="{{ '/assets/videos/projects/hku-home-robot.mp4' | relative_url }}?v=2" type="video/mp4">
-            <a href="{{ '/assets/videos/projects/hku-home-robot.mp4' | relative_url }}?v=2">Watch project demonstration</a>
-        </video>
-        <div>
-            <h3>Home Service Robot Combining Agent Orchestration and Vision-Language Navigation</h3>
-            <a class="project-institution" href="https://www.hku.hk/" target="_blank" rel="noopener noreferrer">
-                <img src="{{ '/assets/images/badges/hku.jpg' | relative_url }}" alt="The University of Hong Kong" loading="lazy" decoding="async">
-            </a>
-            <p><strong>My contribution:</strong> VLM-based long-horizon task decomposition and dynamic semantic map updates.</p>
-        </div>
-    </article>
-</section>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Yutong Shen</title>
+  <link rel="canonical" href="https://syt2004.github.io/">
+  <script>location.replace('./' + location.search + (location.hash || '#about'));</script>
+  <noscript><meta http-equiv="refresh" content="0; url=./#about"></noscript>
+</head>
+<body><a href="./#about">About Yutong Shen</a></body>
+</html>

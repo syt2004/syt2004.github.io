@@ -1,68 +1,43 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Yutong Shen — AI researcher.">
-  <title>Yutong Shen</title>
-  <link rel="canonical" href="https://syt2004.github.io/">
-  <meta property="og:type" content="profile">
-  <meta property="og:title" content="Yutong Shen">
-  <meta property="og:url" content="https://syt2004.github.io/">
-  <meta property="og:image" content="https://syt2004.github.io/assets/images/etc/avatar.png">
-  <meta property="og:image:alt" content="Yutong Shen">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:image" content="https://syt2004.github.io/assets/images/etc/avatar.png">
-  <link rel="image_src" href="https://syt2004.github.io/assets/images/etc/avatar.png">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfilePage",
-    "url": "https://syt2004.github.io/",
-    "image": "https://syt2004.github.io/assets/images/etc/avatar.png",
-    "mainEntity": {
-      "@type": "Person",
-      "@id": "https://syt2004.github.io/#person",
-      "name": "Yutong Shen",
-      "url": "https://syt2004.github.io/",
-      "image": "https://syt2004.github.io/assets/images/etc/avatar.png",
-      "sameAs": ["https://github.com/syt2004", "https://scholar.google.com/citations?user=qo0H0F0AAAAJ"]
-    }
-  }
-  </script>
-  <link rel="stylesheet" href="assets/css/intro.css?v=6">
-  <script src="assets/js/intro.js?v=4" defer></script>
-</head>
-<body>
-  <main class="intro" aria-label="Yutong Shen, AI researcher">
-    <div class="hand" aria-hidden="true">
-      <video id="wave" muted loop playsinline preload="auto" poster="assets/videos/intro/sharpa-wave-poster.jpg">
-        <source src="assets/videos/intro/sharpa-wave.mp4?v=3" type="video/mp4">
-      </video>
+---
+layout: default
+title: Yutong Shen
+show_intro: true
+navbar_title: Home
+body_class: academic-home
+---
+
+<div class="row">
+    <div class="col-lg-3 col-md-4">
+        {% include widgets/profile_card_mini.html %}
     </div>
-    <div class="greeting">
-    <h1>
-      <span class="sr-only">Hi, I'm Yutong Shen, an AI researcher.</span>
-      <span class="typed" aria-hidden="true"><span id="typed-text">Hi, I'm Yutong Shen, an AI researcher.</span><span class="cursor"></span></span>
-    </h1>
-    <nav class="social-links" aria-label="Contact and academic profiles">
-      <a class="social-button" href="mailto:syt20041029@126.com" aria-label="Email" title="Email">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
-      </a>
-      <a class="social-button" href="https://scholar.google.com/citations?user=qo0H0F0AAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 1 10l4.5 3.3V9.5L12 5l6.5 4.5v3.8L23 10 12 2Z"/><circle cx="12" cy="15.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-      </a>
-      <a class="social-button" href="https://github.com/syt2004" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.5v-2.1c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.5-.3-5.1-1.3-5.1-5.6 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.5.1-3 0 0 1-.3 3.1 1.1a10.6 10.6 0 0 1 5.6 0c2.1-1.4 3.1-1.1 3.1-1.1.6 1.5.2 2.7.1 3 .7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.3-5.1 5.6.4.3.8 1 .8 2.1V22c0 .3.2.6.8.5A11.1 11.1 0 0 0 12 .9Z"/></svg>
-      </a>
-      <button class="social-button social-placeholder" type="button" aria-label="X / Twitter — coming soon" aria-disabled="true" title="X / Twitter — coming soon">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4.5L20 21h-4.5L4 3Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m20 3-6.4 7.6M4 21l6.4-7.6" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
-      </button>
-    </nav>
-    <a class="about-button" href="index_layout2.html">Get to know me! <span aria-hidden="true">🙂</span></a>
+    <div class="col-lg-9 col-md-8">
+
+        {% include widgets/profile_card_bio_only.html %}
     </div>
-    <button class="replay" type="button" hidden aria-label="Replay greeting">Replay <span aria-hidden="true">↻</span></button>
-  </main>
-  <a class="credit" href="https://www.youtube.com/watch?v=GcTUlOHvdOs" target="_blank" rel="noopener noreferrer">Hand footage · Sharpa</a>
-</body>
-</html>
+</div>
+
+        {% if site.data.display.homepage.show_experience %}
+            {% include widgets/experience_card.html %}
+        {% endif %}
+
+        {% if site.data.display.homepage.show_selected_publications %}
+        {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
+        {% include widgets/home_publications.html publications=pubs %}
+        {% endif %}
+
+<section class="projects-section" aria-labelledby="projects-title">
+    <h2 id="projects-title">Projects</h2>
+    <article class="project-entry">
+        <video class="project-video" controls autoplay muted loop playsinline preload="metadata" poster="{{ '/assets/images/projects/hku-home-robot.jpg' | relative_url }}" aria-label="Home service robot project demonstration">
+            <source src="{{ '/assets/videos/projects/hku-home-robot.mp4' | relative_url }}?v=2" type="video/mp4">
+            <a href="{{ '/assets/videos/projects/hku-home-robot.mp4' | relative_url }}?v=2">Watch project demonstration</a>
+        </video>
+        <div>
+            <h3>Home Service Robot Combining Agent Orchestration and Vision-Language Navigation</h3>
+            <a class="project-institution" href="https://www.hku.hk/" target="_blank" rel="noopener noreferrer">
+                <img src="{{ '/assets/images/badges/hku.jpg' | relative_url }}" alt="The University of Hong Kong" loading="lazy" decoding="async">
+            </a>
+            <p><strong>My contribution:</strong> VLM-based long-horizon task decomposition and dynamic semantic map updates.</p>
+        </div>
+    </article>
+</section>

@@ -26,4 +26,5 @@ authors:
 links:
   OpenReview: https://openreview.net/forum?id=fKUxd789PJ
   PDF: https://openreview.net/pdf?id=fKUxd789PJ
+  arXiv: https://arxiv.org/pdf/2612.10186
 ---

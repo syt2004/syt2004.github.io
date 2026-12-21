@@ -22,6 +22,5 @@ authors:
 - Lei Zhang
 - Chenguang Yang
 links:
-  Paper: https://openreview.net/forum?id=lDeUCA7kR8
-  Page: https://sites.google.com/view/detach-learning-anonymous
+  Paper: https://arxiv.org/pdf/2610.29565
 ---

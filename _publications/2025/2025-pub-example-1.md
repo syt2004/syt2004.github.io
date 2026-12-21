@@ -30,4 +30,5 @@ authors:
   - Wei Dong
 links:
   Paper: https://dl.acm.org/doi/epdf/10.1145/3746027.3755643
+  arXiv: https://arxiv.org/pdf/2505.19139
 ---

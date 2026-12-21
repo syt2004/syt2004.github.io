@@ -26,6 +26,5 @@ authors:
   - Yangning Li
   - Yinghui Li
 links:
-  Code: https://github.com/luost26/bubble-visual-hash
-  Demo: https://luost26.github.io/bubble-visual-hash
+  Paper: https://dl.acm.org/doi/pdf/10.1145/3767308.3835209
 ---

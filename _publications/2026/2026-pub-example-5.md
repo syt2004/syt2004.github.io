@@ -19,6 +19,6 @@ authors:
 - Ruizhe Xia
 - Tongtong Feng
 links:
-  Paper: https://openreview.net/forum?id=lDeUCA7kR8
+  Paper: https://openreview.net/pdf?id=lDeUCA7kR8
   Page: https://sites.google.com/view/detach-learning-anonymous
 ---

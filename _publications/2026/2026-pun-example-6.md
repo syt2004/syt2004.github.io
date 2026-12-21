@@ -19,5 +19,5 @@ authors:
 - Liyang Gao
 - Zhixiang He
 links:
-  Paper: https://www.cell.com
+  Paper: https://arxiv.org/pdf/2610.15307
 ---

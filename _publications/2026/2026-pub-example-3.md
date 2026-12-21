@@ -19,5 +19,5 @@ authors:
 - Chenyang Qi
 - Yue Ma
 links:
-  Paper: https://ojs.aaai.org/index.php/AAAI/article/view/37660
+  Paper: https://ojs.aaai.org/index.php/AAAI/article/download/37660/41622
 ---

@@ -1,20 +1,20 @@
 body.academic-home { padding-top: 0; }
 .wallpaper {
   position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(165deg, #d9eeff 0%, #f6faff 33%, #fff 53%, #fff1de 85%);
+  background: #fff;
 }
-.wallpaper svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.wallpaper .landscape { position: absolute; inset: 0; width: 100%; height: 100%; }
 .wallpaper-sun {
   position: absolute; left: 84%; top: 31%; width: min(14vw, 22svh);
-  aspect-ratio: 1; border-radius: 50%; transform: translate(-50%, -50%);
-  background: linear-gradient(150deg, #ffcd8c, #ffa68c);
+  aspect-ratio: 1;  transform: translate(-50%, -50%);
+  overflow: visible;
 }
 .intro .hand { mix-blend-mode: multiply; }
 @media (scripting: enabled) {
   body:not(.js) .intro .greeting { visibility: hidden; }
   body:not(.js) .intro .hand { transform: translate(-50%, -50%); }
 }
-.intro .replay, .academic-home .intro a.credit { color: #fff !important; }
+.intro .replay, .academic-home .intro a.credit { color: #fff !important; text-shadow: 0 1px 3px #143482; }
 @media (prefers-reduced-motion: no-preference) {
   .ridge-far { animation: ridge-drift 24s ease-in-out -9s infinite alternate; }
   .ridge-middle { animation: ridge-drift 19s ease-in-out -6s infinite alternate-reverse; }
@@ -28,7 +28,7 @@ body.academic-home { padding-top: 0; }
 @keyframes sunrise { to { transform: translate(-50%, -61%); } }
 @media (max-width: 640px) {
   .wallpaper-sun { width: 22vw; left: 79%; top: 19%; }
-  .wallpaper svg { width: 150%; left: -32%; height: 70%; top: 30%; }
+  .wallpaper .landscape { width: 150%; left: -32%; height: 52%; top: 48%; }
 }
 #intro { position: sticky; top: min(0px, 100svh - 440px); z-index: 0; }
 .profile-content { position: relative; z-index: 1; background: #fff; display: flow-root; }

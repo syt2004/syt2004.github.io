@@ -1,25 +1,43 @@
 <div class="wallpaper" aria-hidden="true">
-  <div class="wallpaper-sun"></div>
-  <svg viewBox="0 0 1440 900" preserveAspectRatio="none" focusable="false">
+  <svg class="wallpaper-sun" viewBox="0 0 200 200" focusable="false">
+    <circle cx="100" cy="100" r="94" fill="#ffb54c"/>
+    <path d="M40 166C-9 119 9 37 74 15C144-10 206 58 184 127C170 175 115 205 62 181C26 165 9 126 13 94"
+          fill="none" stroke="#13151b" stroke-width="5" stroke-linecap="round"/>
+    <path d="M12 39L-12 18L-4 14L17 36ZM38 14L23-17L32-21L43 12ZM65 3L63-26L71-25L70 2Z" fill="#15171b"/>
+    <path d="M132 14Q166 26 177 61Q153 28 132 25Z" fill="#fff"/>
+    <g fill="#15171b">
+      <circle cx="194" cy="124" r="4"/><circle cx="205" cy="110" r="2"/>
+      <circle cx="210" cy="130" r="1.5"/><circle cx="199" cy="141" r="2"/>
+    </g>
+  </svg>
+  <svg class="landscape" viewBox="0 0 1440 900" preserveAspectRatio="none" focusable="false">
     <defs>
-      <linearGradient id="far-ridge" x2="0" y2="1">
-        <stop stop-color="#b6c3f7"/>
-        <stop offset="1" stop-color="#e1eafa"/>
-      </linearGradient>
-      <linearGradient id="blue-ridge" x2=".85" y2=".5">
-        <stop stop-color="#bedff7"/>
-        <stop offset="1" stop-color="#80b1ed"/>
-      </linearGradient>
-      <linearGradient id="near-ridge" x2=".9" y2=".3">
-        <stop stop-color="#6d9ded"/>
-        <stop offset="1" stop-color="#5178cd"/>
-      </linearGradient>
+      <pattern id="ink-dots" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+        <circle cx="4" cy="4" r="2.3" fill="#171922"/>
+      </pattern>
     </defs>
-    <path class="ridge-far" fill="url(#far-ridge)"
-      d="M-140 795 C180 724 325 810 620 741 S974 672 1120 503 S1355 368 1580 192 V1040 H-140Z"/>
-    <path class="ridge-middle" fill="url(#blue-ridge)"
-      d="M-140 570 C123 585 208 733 447 713 S790 587 1015 660 S1355 670 1580 505 V1040 H-140Z"/>
-    <path class="ridge-front" fill="url(#near-ridge)"
-      d="M-140 720 C230 575 405 895 790 799 S1180 510 1580 558 V1040 H-140Z"/>
+    <g class="ridge-far">
+      <path fill="#b7a3ff" d="M-140 795C180 724 325 810 620 741S974 672 1120 503S1355 368 1580 192V1040H-140Z"/>
+      <path fill="#15171b" d="M918 671C1095 615 1086 416 1365 315L1340 330L1441 283C1156 394 1165 486 1057 582Q998 652 918 671Z"/>
+      <path fill="url(#ink-dots)" d="M1200 580Q1315 383 1500 362V600Z"/>
+      <path fill="none" stroke="white" stroke-width="7" stroke-linecap="round" d="M1138 539L1217 448L1183 514L1276 423"/>
+    </g>
+    <g class="ridge-middle">
+      <path fill="#60dfc3" d="M-140 570C123 585 208 733 447 713S790 587 1015 660S1355 670 1580 505V1040H-140Z"/>
+      <path fill="#16181c" d="M226 689Q364 746 548 692C747 631 814 574 1050 673C823 598 741 638 551 700Q373 753 226 689Z"/>
+      <path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" d="M588 715Q755 642 875 653"/>
+      <g fill="#16181c">
+        <circle cx="562" cy="671" r="5"/><circle cx="548" cy="660" r="2"/>
+        <circle cx="575" cy="648" r="3"/><circle cx="585" cy="664" r="1.8"/>
+        <circle cx="556" cy="634" r="1.5"/><circle cx="526" cy="675" r="2"/>
+      </g>
+    </g>
+    <g class="ridge-front">
+      <path fill="#3868ed" d="M-140 720C230 575 405 895 790 799S1180 510 1580 558V1040H-140Z"/>
+      <path fill="#15171b" d="M-80 693C209 583 435 928 831 777C1099 678 1162 502 1550 548C1172 520 1115 680 836 789C412 937 236 603-80 702Z"/>
+      <path fill="#fff" d="M-15 697Q85 664 228 727Q79 679-15 707ZM954 759Q1150 609 1314 587Q1117 643 954 759Z"/>
+      <path fill="url(#ink-dots)" opacity=".45" d="M338 930Q451 833 706 846L849 927Z"/>
+      <path fill="none" stroke="#15171b" stroke-linecap="round" stroke-width="8" d="M1256 699L1355 633L1283 716L1383 651"/>
+    </g>
   </svg>
 </div>

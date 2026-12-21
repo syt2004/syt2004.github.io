@@ -1,15 +1,35 @@
 body.academic-home { padding-top: 0; }
-.intro-light { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-.intro-light g { transform-origin: center; }
-.intro .hand { mix-blend-mode: multiply; }
-@media (prefers-reduced-motion: no-preference) {
-  .light-halo { animation: halo-drift 19s ease-in-out infinite alternate; }
-  .light-swell { animation: silk-drift 14s ease-in-out -5s infinite alternate; }
-  .light-fold { animation: fold-drift 11s ease-in-out -3s infinite alternate; }
+.wallpaper {
+  position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(165deg, #d9eeff 0%, #f6faff 33%, #fff 53%, #fff1de 85%);
 }
-@keyframes halo-drift { to { transform: translate(4%, 6%) rotate(-4deg); } }
-@keyframes silk-drift { to { transform: translate(-5%, -4%) rotate(-5deg); } }
-@keyframes fold-drift { to { transform: translate(4%, 3%) rotate(6deg); } }
+.wallpaper svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.wallpaper-sun {
+  position: absolute; left: 84%; top: 31%; width: min(14vw, 22svh);
+  aspect-ratio: 1; border-radius: 50%; transform: translate(-50%, -50%);
+  background: linear-gradient(150deg, #ffcd8c, #ffa68c);
+}
+.intro .hand { mix-blend-mode: multiply; }
+@media (scripting: enabled) {
+  body:not(.js) .intro .greeting { visibility: hidden; }
+  body:not(.js) .intro .hand { transform: translate(-50%, -50%); }
+}
+.intro .replay, .academic-home .intro a.credit { color: #fff !important; }
+@media (prefers-reduced-motion: no-preference) {
+  .ridge-far { animation: ridge-drift 24s ease-in-out -9s infinite alternate; }
+  .ridge-middle { animation: ridge-drift 19s ease-in-out -6s infinite alternate-reverse; }
+  .ridge-front { animation: ridge-drift 16s ease-in-out -7s infinite alternate; }
+  .wallpaper-sun { animation: sunrise 20s ease-in-out infinite alternate; }
+}
+@keyframes ridge-drift {
+  from { transform: translate(-2%, 1%); }
+  to { transform: translate(2%, -1%); }
+}
+@keyframes sunrise { to { transform: translate(-50%, -61%); } }
+@media (max-width: 640px) {
+  .wallpaper-sun { width: 22vw; left: 79%; top: 19%; }
+  .wallpaper svg { width: 150%; left: -32%; height: 70%; top: 30%; }
+}
 #intro { position: sticky; top: min(0px, 100svh - 440px); z-index: 0; }
 .profile-content { position: relative; z-index: 1; background: #fff; display: flow-root; }
 @media (max-width: 640px) {
@@ -22,7 +42,7 @@ body.academic-home { padding-top: 0; }
 #about:focus { outline: none; }
 #projects-title { scroll-margin-top: 80px; }
 .academic-home .intro a.social-button { color: white !important; text-decoration: none; }
-.academic-home .intro a.credit { color: #777 !important; }
+
 .intro { color: #191919; font-family: Arial, Helvetica, sans-serif; position: relative; width: 100%; height: 100svh; min-height: 440px; overflow: hidden; }
 .hand { position: absolute; left: 50%; top: 50%; width: min(420px, 30vw, 70svh); transform: translate(-50%, -50%); }
 .hand video { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; }

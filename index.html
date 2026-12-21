@@ -28,15 +28,16 @@ body_class: academic-home
 <section class="projects-section" aria-labelledby="projects-title">
     <h2 id="projects-title">Projects</h2>
     <article class="project-entry">
-        <video class="project-video" controls autoplay muted loop playsinline preload="metadata" poster="{{ '/assets/images/projects/hku-home-robot.jpg' | relative_url }}" aria-label="Home service robot project demonstration">
+        <video class="project-video" controls muted loop playsinline preload="metadata" poster="{{ '/assets/images/projects/hku-home-robot.jpg' | relative_url }}" aria-label="Home service robot project demonstration">
             <source src="{{ '/assets/videos/projects/hku-home-robot.mp4' | relative_url }}?v=2" type="video/mp4">
             <a href="{{ '/assets/videos/projects/hku-home-robot.mp4' | relative_url }}?v=2">Watch project demonstration</a>
         </video>
-        <div>
-            <h3>Home Service Robot Combining Agent Orchestration and Vision-Language Navigation</h3>
+        <button class="project-toggle" type="button" aria-label="Play project video" hidden></button>
+        <div class="project-summary">
             <a class="project-institution" href="https://www.hku.hk/" target="_blank" rel="noopener noreferrer">
                 <img src="{{ '/assets/images/badges/hku.jpg' | relative_url }}" alt="The University of Hong Kong" loading="lazy" decoding="async">
             </a>
+            <h3>Home Service Robot Combining Agent Orchestration and Vision-Language Navigation</h3>
             <p><strong>My contribution:</strong> VLM-based long-horizon task decomposition and dynamic semantic map updates.</p>
         </div>
     </article>

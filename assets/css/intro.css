@@ -1,8 +1,13 @@
 body.academic-home { padding-top: 0; }
+#intro { position: sticky; top: min(0px, 100svh - 440px); z-index: 0; }
+.profile-content { position: relative; z-index: 1; background: #fff; display: flow-root; }
+@media (max-width: 640px) {
+  #intro { top: min(0px, 100svh - 620px); }
+}
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
 }
-#about { position: sticky; top: 0; z-index: 1020; margin-bottom: 24px; }
+#about > .navbar { position: sticky; top: 0; z-index: 1020; margin-bottom: 24px; }
 #about:focus { outline: none; }
 #projects-title { scroll-margin-top: 80px; }
 .academic-home .intro a.social-button { color: white !important; text-decoration: none; }

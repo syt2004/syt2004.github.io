@@ -3,7 +3,7 @@ body.academic-home { padding-top: 0; }
   position: absolute; inset: 0; pointer-events: none;
   background: #fff;
 }
-.wallpaper .landscape { position: absolute; inset: 0; width: 100%; height: 100%; }
+.wallpaper .landscape { position: absolute; bottom: 0; left: 0; width: 100%; height: 76%; }
 .wallpaper-sun {
   position: absolute; left: 84%; top: 31%; width: min(14vw, 22svh);
   aspect-ratio: 1;  transform: translate(-50%, -50%);
@@ -16,7 +16,12 @@ body.academic-home { padding-top: 0; }
 }
 .intro .replay, .academic-home .intro a.credit { color: #fff !important; text-shadow: 0 1px 3px #143482; }
 @media (prefers-reduced-motion: no-preference) {
-  .ridge-far { animation: ridge-drift 24s ease-in-out -9s infinite alternate; }
+  /* Independent translations leave the entrance transforms untouched. */
+  .intro h1 { translate: 0 calc(var(--scroll-distance, 0px) * -.34); }
+  .intro .social-links { translate: 0 calc(var(--scroll-distance, 0px) * -.26); }
+  .intro .hand { translate: 0 calc(var(--scroll-distance, 0px) * -.20); }
+  .intro .wallpaper { translate: 0 calc(var(--scroll-distance, 0px) * -.09); }
+  .intro.scrolled .wallpaper * { animation-play-state: paused; }
   .ridge-middle { animation: ridge-drift 19s ease-in-out -6s infinite alternate-reverse; }
   .ridge-front { animation: ridge-drift 16s ease-in-out -7s infinite alternate; }
   .wallpaper-sun { animation: sunrise 20s ease-in-out infinite alternate; }
@@ -28,7 +33,7 @@ body.academic-home { padding-top: 0; }
 @keyframes sunrise { to { transform: translate(-50%, -61%); } }
 @media (max-width: 640px) {
   .wallpaper-sun { width: 22vw; left: 79%; top: 19%; }
-  .wallpaper .landscape { width: 150%; left: -32%; height: 52%; top: 48%; }
+  .wallpaper .landscape { width: 150%; left: -32%; height: 42%; }
 }
 #intro { position: sticky; top: min(0px, 100svh - 440px); z-index: 0; }
 .profile-content { position: relative; z-index: 1; background: #fff; display: flow-root; }

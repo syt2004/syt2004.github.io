@@ -6,6 +6,23 @@
   const text = document.querySelector('#typed-text');
   const replay = document.querySelector('.replay');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const about = document.getElementById('about');
+  let previousDistance;
+  function syncScroll() {
+    // Measure only the part of the intro covered by the advancing profile.
+    const frame = intro.getBoundingClientRect();
+    const distance = reducedMotion.matches ? 0 :
+      Math.min(frame.height, Math.max(0, frame.bottom - about.getBoundingClientRect().top));
+    if (distance === previousDistance) return;
+    previousDistance = distance;
+    intro.style.setProperty('--scroll-distance', distance + 'px');
+    intro.classList.toggle('scrolled', distance > 0);
+  }
+  window.addEventListener('scroll', syncScroll, { passive: true });
+  window.addEventListener('resize', syncScroll);
+  window.addEventListener('pageshow', syncScroll);
+  reducedMotion.addEventListener('change', syncScroll);
+  syncScroll();
   const message = "Hi, I'm Yutong Shen,\nan AI researcher.";
   let run = 0;
   let moving = false;

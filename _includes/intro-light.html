@@ -1,0 +1,44 @@
+<svg class="intro-light" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="silk" x1="0" y1="0" x2=".23" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".26" stop-color="#a6d9ff" stop-opacity=".38"/>
+      <stop offset=".47" stop-color="#919cff" stop-opacity=".42"/>
+      <stop offset=".6" stop-color="#fff" stop-opacity=".92"/>
+      <stop offset=".76" stop-color="#9bdfff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#e0d7ff" stop-opacity=".14"/>
+    </linearGradient>
+    <linearGradient id="rim">
+      <stop stop-color="#96d9ff" stop-opacity="0"/>
+      <stop offset=".3" stop-color="#91baff"/>
+      <stop offset=".52" stop-color="#fff"/>
+      <stop offset=".8" stop-color="#aaa4ff"/>
+      <stop offset="1" stop-color="#71cfff"/>
+    </linearGradient>
+    <radialGradient id="pearl">
+      <stop stop-color="#b8caff" stop-opacity=".52"/>
+      <stop offset=".55" stop-color="#b8eaff" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g class="light-halo">
+    <ellipse cx="1390" cy="380" rx="540" ry="600" fill="url(#pearl)"/>
+    <ellipse cx="210" cy="-95" rx="590" ry="370" fill="url(#pearl)"/>
+    <path fill="url(#silk)" opacity=".52" d="M-150 265 C230 -94 460 230 900 -140 L-150 -180Z"/>
+    <path fill="none" stroke="white" stroke-width="2" d="M-150 265 C230 -94 460 230 900 -140"/>
+  </g>
+  <g class="light-swell">
+    <path fill="url(#silk)" d="M-200 695 C205 945 590 584 974 712 C1350 841 1240 82 1630 5 L1630 1050 L-200 1050Z"/>
+    <path fill="none" stroke="url(#rim)" stroke-width="1.6" d="M-200 695 C205 945 590 584 974 712 C1350 841 1240 82 1630 5"/>
+    <path fill="url(#pearl)" d="M-210 980 C490 941 735 782 1020 640 C1300 500 1160 100 1620 -100 L1630 1100Z"/>
+  </g>
+  <g class="light-fold">
+    <path fill="url(#silk)" opacity=".72" d="M-120 940 C410 480 798 1050 1120 586 C1260 384 1320 230 1630 300 L1650 440 C1110 442 1430 1010 640 1040 L-120 1100Z"/>
+    <g fill="none" stroke="white">
+      {% for i in (0..23) %}
+      <path stroke-opacity="{{ i | times: 0.01 | minus: 0.26 | abs }}" stroke-width="1.2"
+        d="M-120 940 C410 {{ i | times: 11 | plus: 480 }} 798 {{ 1050 | minus: i }} 1120 {{ i | times: 6 | plus: 586 }} C1260 {{ i | times: 4 | plus: 384 }} 1320 {{ i | times: 8 | plus: 230 }} 1630 300"/>
+      {% endfor %}
+    </g>
+  </g>
+</svg>

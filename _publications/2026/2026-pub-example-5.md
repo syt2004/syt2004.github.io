@@ -6,6 +6,7 @@ date:           2026-01-05 00:01:00 +0800
 selected:       false
 pub:            "Life Long Agent @ ICLR"
 accepted:       true
+workshop:       true
 pub_date:       "2026"
 keywords: "Disentangled Representations, Cross-Domain Learning, Long-Horizon Tasks"
 abstract: >-

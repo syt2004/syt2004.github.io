@@ -1,0 +1,11 @@
+---
+layout: default
+title : Workshop
+body_class: academic-home
+navbar_title: Workshop
+body_attr: >-
+  data-spy="scroll" data-target="#navbar-year" data-offset="100"
+---
+
+{% assign papers = site.publications | where: "workshop", true | where: "accepted", true %}
+{% include widgets/publication_archive.html papers=papers %}

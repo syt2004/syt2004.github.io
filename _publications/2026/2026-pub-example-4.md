@@ -6,6 +6,7 @@ date:           2026-01-05 00:01:00 +0800
 selected:       false
 pub:            "ViSCALE @ CVPR"
 accepted:       true
+workshop:       true
 pub_date:       "2026"
 keywords: "Hierarchical World Models, Skill Composition, Humanoid Control"
 abstract: >-

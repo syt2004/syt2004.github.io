@@ -6,5 +6,7 @@ pages:
 #   url: /index_layout2
 - name: Publications
   url: /publications
+- name: Workshop
+  url: /workshop
 - name: Blog
   url: /blog

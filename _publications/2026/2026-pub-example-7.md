@@ -6,6 +6,7 @@ date:           2026-01-05 00:01:00 +0800
 selected:       false
 pub:            "5th Sensorimotor-Augmented Teleoperation @ IROS"
 accepted:       true
+workshop:       true
 presentation:   "Oral"
 pub_date:       "2026"
 keywords: "Robot Teleoperation, Actuation Constraints, Coupled Transmissions"
